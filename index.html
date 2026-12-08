@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Proyecto PAEC</title>
+
+<style type="text/css">
+
+* {
+box-sizing: border-box;
+}
+
+body {
+background-color: #edf3f8;
+font-family: Arial;
+color: #263445;
+margin: 0;
+}
+
+header {
+background: linear-gradient(rgba(9,35,58,0.8), rgba(9,35,58,0.8)), url("https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1400");
+background-size: cover;
+background-position: center;
+color: white;
+text-align: center;
+padding: 90px 20px;
+}
+
+header h1 {
+font-size: 42px;
+margin-bottom: 10px;
+}
+
+header p {
+background: none;
+color: white;
+font-size: 18px;
+}
+
+nav {
+background-color: #123b5d;
+padding: 18px;
+text-align: center;
+position: sticky;
+top: 0;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #8ee3f5;
+}
+
+.contenedor {
+max-width: 1100px;
+margin: auto;
+padding: 25px;
+}
+
+.seccion {
+background-color: white;
+padding: 25px;
+margin: 25px 0;
+border-radius: 15px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+color: #123b5d;
+border-left: 6px solid #2c91ad;
+padding-left: 12px;
+}
+
+h3 {
+color: #176078;
+}
+
+p {
+line-height: 1.7;
+}
+
+.imagen {
+width: 100%;
+max-height: 330px;
+object-fit: cover;
+border-radius: 12px;
+margin: 15px 0;
+}
+
+.dos-columnas {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+}
+
+.tarjeta {
+background-color: #edf5fa;
+padding: 18px;
+border-radius: 12px;
+}
+
+.boton {
+display: inline-block;
+background-color: #123b5d;
+color: white;
+padding: 12px 18px;
+border-radius: 8px;
+text-decoration: none;
+margin-top: 10px;
+}
+
+.boton:hover {
+background-color: #246b83;
+}
+
+.encuesta {
+background-color: #dcebf4;
+padding: 22px;
+border-radius: 15px;
+}
+
+.pregunta {
+background-color: white;
+padding: 15px;
+margin: 15px 0;
+border-radius: 10px;
+}
+
+input {
+margin: 8px;
+}
+
+button {
+background-color: #123b5d;
+color: white;
+padding: 14px 22px;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #246b83;
+}
+
+footer {
+background-color: #123b5d;
+color: white;
+text-align: center;
+padding: 25px;
+margin-top: 30px;
+}
+
+footer p {
+background: none;
+}
+
+@media (max-width: 650px) {
+
+header h1 {
+font-size: 30px;
+}
+
+nav {
+position: static;
+line-height: 2.5;
+}
+
+nav a {
+display: inline-block;
+margin: 5px;
+}
+
+.dos-columnas {
+grid-template-columns: 1fr;
+}
+
+.contenedor {
+padding: 12px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>PROYECTO PAEC</h1>
+<p>Prevencion de Adicciones y Cuidado de la Salud</p>
+<p>Aprender a cuidarnos también es construir nuestro futuro.</p>
+</header>
+
+<nav>
+<a href="#salud">Salud integral</a>
+<a href="#drogas">Drogas</a>
+<a href="#tabaco">Tabaquismo</a>
+<a href="#adicciones">Adicciones</a>
+<a href="#deporte">Deporte</a>
+<a href="#emociones">Emociones</a>
+<a href="#dental">Salud bucal</a>
+<a href="#encuesta">Encuesta</a>
+</nav>
+
+<div class="contenedor">
+
+<script type="text/javascript">
+
+nombre = prompt("Ingresa tu nombre");
+
+alert("Bienvenido " + nombre + " al Proyecto PAEC. Tu bienestar es importante.");
+
+fecha = new Date();
+
+document.write("<p>Fecha de consulta: " + fecha + "</p>");
+
+respuesta = confirm("¿Estás dispuesto a cuidar tu salud física y emocional?");
+
+if (respuesta == true) {
+alert("¡Excelente " + nombre + "! Cada decisión saludable construye tu futuro.");
+} else {
+alert("Nunca es tarde para comenzar a cuidar de ti. Tu salud importa.");
+}
+
+</script>
+
+<div class="seccion" id="salud">
+
+<h2>1. La importancia de la salud integral</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1100" alt="Bienestar y tranquilidad">
+
+<p>La salud integral consiste en mantener un equilibrio entre nuestro bienestar físico, mental y social. No solamente significa no tener enfermedades, también implica sentirnos bien con nosotros mismos, mantener relaciones saludables y tomar decisiones responsables.</p>
+
+<p>Nuestro cuerpo y nuestras emociones están relacionados. Cuando descuidamos nuestra salud podemos experimentar cansancio, estrés, dificultades para concentrarnos y problemas en nuestra convivencia.</p>
+
+</div>
+
+<div class="seccion" id="drogas">
+
+<h2>2. Las drogas y sus efectos en la cavidad oral</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100" alt="Cuidado dental">
+
+<p>El consumo de sustancias puede provocar diferentes daños en nuestra boca. Dependiendo de la sustancia, pueden aparecer problemas como sequedad bucal, caries, desgaste dental, rechinamiento de dientes y enfermedades en las encías.</p>
+
+<div class="dos-columnas">
+
+<div class="tarjeta">
+<h3>Consecuencias físicas</h3>
+<p>La disminución de saliva facilita la aparición de caries. También pueden presentarse lesiones en los tejidos, mal aliento y deterioro de los dientes.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Consecuencias socioemocionales</h3>
+<p>Las adicciones pueden afectar la autoestima, generar inseguridad por la apariencia física y provocar dificultades en las relaciones familiares y sociales. También pueden producir ansiedad, dependencia y aislamiento.</p>
+</div>
+
+</div>
+</div>
+
+<div class="seccion" id="tabaco">
+
+<h2>3. Tabaquismo y sus riesgos</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1100" alt="Actividad física y bienestar">
+
+<p>El tabaco contiene sustancias dañinas que afectan diferentes órganos del cuerpo. En la boca puede provocar manchas en los dientes, mal aliento, enfermedades periodontales y aumentar el riesgo de cáncer oral.</p>
+
+<h3>Impacto en nuestra vida</h3>
+<p>La dependencia al tabaco puede dificultar el control de nuestras decisiones. También puede generar preocupación, problemas económicos y conflictos con las personas cercanas.</p>
+
+<h3>Prevención</h3>
+<p>Evitar el consumo de tabaco, informarse sobre sus consecuencias y buscar apoyo profesional son acciones importantes para proteger nuestra salud.</p>
+
+</div>
+
+<div class="seccion" id="adicciones">
+
+<h2>4. Riesgos y prevención de las adicciones</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1100" alt="Personas realizando deporte">
+
+<p>Las adicciones pueden afectar el funcionamiento del cerebro, la capacidad de tomar decisiones y el control de nuestros comportamientos. También pueden perjudicar el rendimiento escolar y la convivencia familiar.</p>
+
+<div class="dos-columnas">
+
+<div class="tarjeta">
+<h3>Factores de riesgo</h3>
+<p>La presión social, la curiosidad, los problemas familiares y la falta de información pueden aumentar la vulnerabilidad ante el consumo de sustancias.</p>
+</div>
+
+<div class="tarjeta">
+<h3>¿Cómo prevenirlas?</h3>
+<p>Aprender a decir no, fortalecer nuestra autoestima, practicar actividades saludables, mantener una buena comunicación familiar y solicitar ayuda cuando sea necesario.</p>
+</div>
+
+</div>
+</div>
+
+<div class="seccion" id="deporte">
+
+<h2>5. Beneficios del deporte</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100" alt="Ejercicio y actividad física">
+
+<p>La actividad física es una herramienta importante para mantener una vida saludable. Practicar deportes como fútbol, natación, atletismo o ciclismo ayuda a fortalecer el cuerpo y mejorar nuestro estado de ánimo.</p>
+
+<div class="dos-columnas">
+
+<div class="tarjeta">
+<h3>Beneficios físicos</h3>
+<p>Mejora la resistencia, fortalece los músculos, protege el corazón y ayuda a mantener un peso saludable.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Beneficios emocionales y sociales</h3>
+<p>El deporte ayuda a liberar tensiones, reducir el estrés y mejorar la confianza personal. También enseña disciplina, respeto, responsabilidad y trabajo en equipo.</p>
+</div>
+
+</div>
+</div>
+
+<div class="seccion" id="emociones">
+
+<h2>6. El ABC de las emociones</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1100" alt="Bienestar emocional">
+
+<p>El ABC de las emociones es un modelo que permite comprender cómo nuestras interpretaciones influyen en nuestros sentimientos y comportamientos.</p>
+
+<div class="dos-columnas">
+
+<div class="tarjeta">
+<h3>A - Acontecimiento</h3>
+<p>Es la situación que ocurre y que puede provocar una reacción emocional.</p>
+</div>
+
+<div class="tarjeta">
+<h3>B - Creencia</h3>
+<p>Es el pensamiento o interpretación que tenemos sobre lo que sucedió.</p>
+</div>
+
+</div>
+
+<div class="tarjeta">
+<h3>C - Consecuencia</h3>
+<p>Es la reacción emocional y el comportamiento que aparecen como resultado de nuestros pensamientos.</p>
+</div>
+
+<h3>Ejemplo de la vida diaria</h3>
+
+<p>A: Un estudiante obtiene una calificación baja.</p>
+<p>B: Piensa que no es capaz de aprender.</p>
+<p>C: Siente tristeza y pierde la motivación.</p>
+
+<p>Una manera diferente de interpretar la situación sería pensar que puede mejorar estudiando y aprendiendo de sus errores.</p>
+
+<h3>¿Por qué es importante?</h3>
+
+<p>Reconocer nuestras emociones nos permite comprender lo que sentimos, controlar nuestras reacciones, resolver conflictos y tomar decisiones más saludables.</p>
+
+<p>Para conocer más sobre este tema, puedes visitar la página oficial del ABC de las emociones de la Secretaría de Educación Pública.</p>
+
+<a class="boton" href="https://abcdelasemociones.sep.gob.mx/" target="_blank">CONOCER EL ABC DE LAS EMOCIONES</a>
+
+</div>
+
+<div class="seccion" id="dental">
+
+<h2>7. Higiene y cuidado dental</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100" alt="Higiene y cuidado dental">
+
+<p>La salud bucal es una parte fundamental de nuestra salud integral. Una buena higiene ayuda a prevenir caries, enfermedades de las encías, infecciones y otros problemas.</p>
+
+<h3>Hábitos para cuidar nuestra boca</h3>
+
+<div class="tarjeta">
+<p>1. Cepillarse los dientes dos veces al día durante dos minutos.</p>
+<p>2. Utilizar pasta dental con flúor.</p>
+<p>3. Usar hilo dental diariamente.</p>
+<p>4. Reducir el consumo de alimentos y bebidas azucaradas.</p>
+<p>5. Visitar regularmente al dentista.</p>
+<p>6. Evitar el tabaco y otras sustancias dañinas.</p>
+</div>
+
+<p>El Instituto Mexicano del Seguro Social cuenta con información para aprender a cuidar nuestra boca y conocer la técnica correcta del cepillado.</p>
+
+<a class="boton" href="https://www.imss.gob.mx/node/110452" target="_blank">CONSULTAR INFORMACIÓN OFICIAL DEL IMSS</a>
+
+</div>
+
+<div class="seccion">
+
+<h2>8. La importancia de tomar buenas decisiones</h2>
+
+<img class="imagen" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100" alt="Bienestar y vida saludable">
+
+<p>Cada decisión que tomamos puede influir en nuestro futuro. Elegir hábitos saludables, alejarnos de las adicciones y cuidar nuestras emociones nos permite desarrollar una mejor calidad de vida.</p>
+
+<p>También es importante reconocer cuándo necesitamos ayuda y comprender que pedir apoyo no significa ser débil, sino tener responsabilidad sobre nuestro bienestar.</p>
+
+</div>
+
+<div class="seccion">
+
+<h2>Conclusión general</h2>
+
+<p>La salud física, bucal y emocional forman parte de nuestro bienestar. Prevenir las adicciones, practicar deporte, cuidar nuestra higiene y aprender a reconocer nuestras emociones son acciones que pueden mejorar nuestra vida.</p>
+
+<p>Este proyecto nos enseña que la prevención comienza con la información y que nuestras decisiones tienen consecuencias en nuestro presente y futuro.</p>
+
+</div>
+
+<div class="seccion" id="encuesta">
+
+<h2>¡TU SALUD ES TU MAYOR INVERSIÓN!</h2>
+
+<h2>ENCUESTA: ¿CUÁNTO APRENDISTE?</h2>
+
+<p>Responde las siguientes cinco preguntas para comprobar cuánto comprendiste sobre los temas de este proyecto.</p>
+
+<div class="encuesta">
+
+<div class="pregunta">
+<h3>1. ¿Qué significa tener una salud integral?</h3>
+<p><input type="radio" name="p1" id="p1a"> Solamente no tener enfermedades.</p>
+<p><input type="radio" name="p1" id="p1b"> Mantener el bienestar físico, mental y social.</p>
+<p><input type="radio" name="p1" id="p1c"> Únicamente hacer ejercicio.</p>
+</div>
+
+<div class="pregunta">
+<h3>2. ¿Qué consecuencia pueden provocar las drogas en la cavidad oral?</h3>
+<p><input type="radio" name="p2" id="p2a"> Mejorar la salud dental.</p>
+<p><input type="radio" name="p2" id="p2b"> Fortalecer las encías.</p>
+<p><input type="radio" name="p2" id="p2c"> Sequedad bucal y caries.</p>
+</div>
+
+<div class="pregunta">
+<h3>3. ¿Cuál es un beneficio emocional del deporte?</h3>
+<p><input type="radio" name="p3" id="p3a"> Aumentar el estrés.</p>
+<p><input type="radio" name="p3" id="p3b"> Provocar aislamiento.</p>
+<p><input type="radio" name="p3" id="p3c"> Reducir el estrés y mejorar la confianza.</p>
+</div>
+
+<div class="pregunta">
+<h3>4. ¿Qué significa la letra B en el ABC de las emociones?</h3>
+<p><input type="radio" name="p4" id="p4a"> Creencia o pensamiento.</p>
+<p><input type="radio" name="p4" id="p4b"> Consecuencia.</p>
+<p><input type="radio" name="p4" id="p4c"> Acontecimiento.</p>
+</div>
+
+<div class="pregunta">
+<h3>5. ¿Cuál es un hábito correcto de higiene dental?</h3>
+<p><input type="radio" name="p5" id="p5a"> Evitar visitar al dentista.</p>
+<p><input type="radio" name="p5" id="p5b"> No utilizar hilo dental.</p>
+<p><input type="radio" name="p5" id="p5c"> Cepillarse los dientes y utilizar hilo dental.</p>
+</div>
+
+<button onclick="calificar()">CALIFICAR RESPUESTAS</button>
+
+</div>
+</div>
+
+</div>
+
+<footer>
+<h2 style="color:white; border:none;">PROYECTO PAEC</h2>
+<p>La prevención comienza con la información.</p>
+<p>¡Cuida tu salud, cuida tu futuro!</p>
+</footer>
+
+<script type="text/javascript">
+
+function calificar() {
+
+correctas = 0;
+
+if (document.getElementById("p1b").checked == true) {
+correctas = correctas + 1;
+}
+
+if (document.getElementById("p2c").checked == true) {
+correctas = correctas + 1;
+}
+
+if (document.getElementById("p3c").checked == true) {
+correctas = correctas + 1;
+}
+
+if (document.getElementById("p4a").checked == true) {
+correctas = correctas + 1;
+}
+
+if (document.getElementById("p5c").checked == true) {
+correctas = correctas + 1;
+}
+
+alert("Obtuviste " + correctas + " de 5 respuestas correctas. ¡Gracias por participar en el Proyecto PAEC!");
+
+}
+
+</script>
+
+</body>
+</html>
+
+we has esta página pública para q todo mundo pueda entrar obvio con las seguridades 
